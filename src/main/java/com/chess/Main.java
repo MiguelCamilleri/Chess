@@ -1,27 +1,29 @@
+
 package com.chess;
+
+import com.chess.gui.BoardPanel;
 
 import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] args) {
 
-        System.out.println("Hello");
+    public static void main(String[] args) {
 
         SwingUtilities.invokeLater(() -> {
 
             JFrame window = new JFrame("Chess");
 
             window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            window.setSize(900, 900);
+
+            window.add(new BoardPanel());
+
+            window.pack();
             window.setLocationRelativeTo(null);
             window.setResizable(false);
 
             window.setVisible(true);
 
         });
-
-        }
     }
+}
