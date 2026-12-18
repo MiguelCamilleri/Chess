@@ -13,11 +13,6 @@ public class BoardPanel extends JPanel {
     private static final int SQUARE_SIZE = 64;
     private static final int PIECE_SIZE = 50;
 
-    //columns
-    private final int a = 0, b = 1, c = 2, d = 3, e = 4, f = 5, g = 6, h = 7;
-    //rows
-    private final int r8 = 0, r7 = 1, r6 = 2, r5 = 3, r4 = 4, r3 = 5, r2 = 6, r1 = 7;
-
 
     private BufferedImage boardImage;
     private PieceImages pieces;
@@ -50,34 +45,37 @@ public class BoardPanel extends JPanel {
         gx.drawImage(boardImage, 0, 0, null);
 
         // Draw pawns
-        for (int col = 0; col < 8; col++) {
-            drawPiece(gx, pieces.blackPawn, col, 1);
-            drawPiece(gx, pieces.whitePawn, col, 6);
+        for (char col = 'a'; col <= 'h'; col++) {
+            drawPiece(gx, pieces.blackPawn, col + "7");
+            drawPiece(gx, pieces.whitePawn, col + "2");
         }
 
         // Draw rooks
-        drawPiece(gx, pieces.blackRook, a, r8);
-        drawPiece(gx, pieces.blackRook, h, r8);
+        drawPiece(gx, pieces.blackRook1, "a8");
+        drawPiece(gx, pieces.blackRook2, "h8");
 
-        drawPiece(gx, pieces.whiteRook, a, r1);
-        drawPiece(gx, pieces.whiteRook, h, r1);
+        drawPiece(gx, pieces.whiteRook1, "a1");
+        drawPiece(gx, pieces.whiteRook2, "h1");
 
-        // Draw Bishops
-        drawPiece(gx, pieces.blackBishop, c, r8);
-        drawPiece(gx, pieces.blackBishop, f, r8);
+        // Draw bishops
+        drawPiece(gx, pieces.blackBishop1, "c8");
+        drawPiece(gx, pieces.blackBishop2, "f8");
 
-        drawPiece(gx, pieces.whiteBishop, c, r1);
-        drawPiece(gx, pieces.whiteBishop, f, r1);
+        drawPiece(gx, pieces.whiteBishop1, "c1");
+        drawPiece(gx, pieces.whiteBishop2, "f1");
 
-        // Draw Knights
-        drawPiece(gx, pieces.blackKnight, b, r8);
-        drawPiece(gx, pieces.blackKnight, g, r8);
+        // Draw knights
+        drawPiece(gx, pieces.blackKnight1, "b8");
+        drawPiece(gx, pieces.blackKnight2, "g8");
 
-        drawPiece(gx, pieces.whiteKnight, b, r1);
-        drawPiece(gx, pieces.whiteKnight, g, r1);
+        drawPiece(gx, pieces.whiteKnight1, "b1");
+        drawPiece(gx, pieces.whiteKnight2, "g1");
     }
 
-    private void drawPiece(Graphics g, BufferedImage image, int col, int row) {
+    private void drawPiece(Graphics g, BufferedImage image, String position) {
+
+        int col = position.charAt(0) - 'a';
+        int row = 8 - Character.getNumericValue(position.charAt(1));
 
         int x = col * SQUARE_SIZE + (SQUARE_SIZE - PIECE_SIZE) / 2;
         int y = row * SQUARE_SIZE + (SQUARE_SIZE - PIECE_SIZE) / 2;

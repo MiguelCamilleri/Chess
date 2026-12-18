@@ -8,12 +8,12 @@ public class PieceImages {
 
     public BufferedImage whitePawn;
     public BufferedImage blackPawn;
-    public BufferedImage whiteRook;
-    public BufferedImage blackRook;
-    public BufferedImage whiteBishop;
-    public BufferedImage blackBishop;
-    public BufferedImage whiteKnight;
-    public BufferedImage blackKnight;
+    public BufferedImage whiteRook1, whiteRook2;
+    public BufferedImage blackRook1, blackRook2;
+    public BufferedImage whiteBishop1, whiteBishop2;
+    public BufferedImage blackBishop1, blackBishop2;
+    public BufferedImage whiteKnight1, whiteKnight2;
+    public BufferedImage blackKnight1, blackKnight2;
 
     public PieceImages() {
 
@@ -21,14 +21,20 @@ public class PieceImages {
             whitePawn = ImageIO.read(getClass().getResource("/images/pieces/WhitePawn.png"));
             blackPawn = ImageIO.read(getClass().getResource("/images/pieces/BlackPawn.png"));
 
-            whiteRook = ImageIO.read(getClass().getResource("/images/pieces/WhiteRook.png"));
-            blackRook = ImageIO.read(getClass().getResource("/images/pieces/BlackRook.png"));
+            whiteRook1 = ImageIO.read(getClass().getResource("/images/pieces/WhiteRook.png"));
+            whiteRook2 = ImageIO.read(getClass().getResource("/images/pieces/WhiteRook.png"));
+            blackRook1 = ImageIO.read(getClass().getResource("/images/pieces/BlackRook.png"));
+            blackRook2 = ImageIO.read(getClass().getResource("/images/pieces/BlackRook.png"));
 
-            whiteBishop = ImageIO.read(getClass().getResource("/images/pieces/WhiteBishop.png"));
-            blackBishop = ImageIO.read(getClass().getResource("/images/pieces/BlackBishop.png"));
+            whiteBishop1 = ImageIO.read(getClass().getResource("/images/pieces/WhiteBishop.png"));
+            whiteBishop2 = ImageIO.read(getClass().getResource("/images/pieces/WhiteBishop.png"));
+            blackBishop1 = ImageIO.read(getClass().getResource("/images/pieces/BlackBishop.png"));
+            blackBishop2 = ImageIO.read(getClass().getResource("/images/pieces/BlackBishop.png"));
 
-            whiteKnight = ImageIO.read(getClass().getResource("/images/pieces/WhiteKnight.png"));
-            blackKnight = ImageIO.read(getClass().getResource("/images/pieces/BlackKnight.png"));
+            whiteKnight1 = ImageIO.read(getClass().getResource("/images/pieces/WhiteKnight.png"));
+            whiteKnight2 = ImageIO.read(getClass().getResource("/images/pieces/WhiteKnight.png"));
+            blackKnight1 = ImageIO.read(getClass().getResource("/images/pieces/BlackKnight.png"));
+            blackKnight2 = ImageIO.read(getClass().getResource("/images/pieces/BlackKnight.png"));
 
         } catch (IOException e) {
             throw new RuntimeException("Could not load chess piece images.", e);
