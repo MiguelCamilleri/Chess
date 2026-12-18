@@ -55,6 +55,13 @@ public class BoardPanel extends JPanel {
 
         drawPiece(g, pieces.whiteRook, 0, 7);
         drawPiece(g, pieces.whiteRook, 7, 7);
+
+        // Draw Bishops
+        drawPiece(g, pieces.blackBishop, 2, 0);
+        drawPiece(g, pieces.blackBishop, 5, 0);
+
+        drawPiece(g, pieces.whiteBishop, 2, 7);
+        drawPiece(g, pieces.whiteBishop, 5, 7);
     }
 
     private void drawPiece(Graphics g, BufferedImage image, int col, int row) {
