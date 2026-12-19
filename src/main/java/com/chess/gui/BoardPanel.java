@@ -70,6 +70,14 @@ public class BoardPanel extends JPanel {
 
         drawPiece(gx, pieces.whiteKnight1, "b1");
         drawPiece(gx, pieces.whiteKnight2, "g1");
+
+        // Draw Queens
+        drawPiece(gx, pieces.whiteQueen, "d1");
+        drawPiece(gx, pieces.blackQueen, "d8");
+
+        // Draw Kings
+        drawPiece(gx, pieces.whiteKing, "e1");
+        drawPiece(gx, pieces.blackKing, "e8");
     }
 
     private void drawPiece(Graphics g, BufferedImage image, String position) {
