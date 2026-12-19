@@ -14,6 +14,8 @@ public class PieceImages {
     public BufferedImage blackBishop1, blackBishop2;
     public BufferedImage whiteKnight1, whiteKnight2;
     public BufferedImage blackKnight1, blackKnight2;
+    public BufferedImage blackQueen, whiteQueen;
+    public BufferedImage blackKing, whiteKing;
 
     public PieceImages() {
 
@@ -35,6 +37,12 @@ public class PieceImages {
             whiteKnight2 = ImageIO.read(getClass().getResource("/images/pieces/WhiteKnight.png"));
             blackKnight1 = ImageIO.read(getClass().getResource("/images/pieces/BlackKnight.png"));
             blackKnight2 = ImageIO.read(getClass().getResource("/images/pieces/BlackKnight.png"));
+
+            whiteKing = ImageIO.read(getClass().getResource("/images/pieces/WhiteKing.png"));
+            blackKing = ImageIO.read(getClass().getResource("/images/pieces/BlackKing.png"));
+
+            whiteQueen = ImageIO.read(getClass().getResource("/images/pieces/WhiteQueen.png"));
+            blackQueen = ImageIO.read(getClass().getResource("/images/pieces/BlackQueen.png"));
 
         } catch (IOException e) {
             throw new RuntimeException("Could not load chess piece images.", e);
